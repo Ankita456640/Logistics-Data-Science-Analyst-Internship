@@ -47,5 +47,4 @@ The Python pipeline executes the following sequential steps:
 ├── 📄 supply_chain_data.csv            # Raw input dataset
 ├── 📄 cleaned_supply_chain_data.csv    # Cleaned, audit-ready dataset
 ├── 📓 supply_chain_cleaning.ipynb      # Python / Jupyter workflow
-├── 📝 Logistics_Data_Report.docx       # Week 1 technical report
 └── 📄 README.md                        # Project documentation
